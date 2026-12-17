@@ -23,7 +23,7 @@
     "svelte": "5.57.3",
     "svelte-check": "4.7.8",
     "typescript": "^5.9.0",
-    "vite": "8.3.5"
+    "vite": "8.4.4"
   },
   "dependencies": {
     "nodemailer": "10.1.7"
